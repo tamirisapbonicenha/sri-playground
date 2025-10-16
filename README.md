@@ -83,15 +83,19 @@ Acesse: http://localhost:3002
 
 Na pasta `server-script`, execute o comando a seguir no terminal:
 
+```bash
 openssl dgst -sha384 -binary script.js | openssl base64 -A
+```
 
 Copie o resultado e adicione no atributo `integrity` do seu `index.html` da aplicação `client`:
 
+```bash
 <script
   src="http://localhost:4000/script.js"
   integrity="sha384-SEU_HASH_AQUI"
   crossorigin="anonymous"
 ></script>
+```
 
 ## Simulando o comportamento
 
